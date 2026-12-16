@@ -47,7 +47,7 @@ Random Forest modelinin R2 değeri yaklaşık 0.8051 çıktı.
 ## Çalıştırma
 
 1. Google Colab uygulamasını açın.
-2. Ev_Fiyat_Tahmini.ipynb dosyasını yükleyin.
+2. Ev_Fiyat_Tahmini (1).ipynb dosyasını yükleyin.
 3. Kod hücrelerini sırayla çalıştırın.
 4. Sonuçları outputs klasöründe inceleyin.
 5.
